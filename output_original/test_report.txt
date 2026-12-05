@@ -1,22 +1,22 @@
-Shards merged: 13210 working servers
-Pool   : 277114 servers kept
-Date   : 2026-12-04 07:04 UTC
-Working: 13210
-Deep check: 11186 marked VIP (3/3 stable)
-Per-country cap 50: 11663 removed from working_clean.txt
-443+WS+TLS subset: 406 servers (821 removed by cap) -> working_443tls.txt
-Fastest ping: 16 ms | median: 573 ms
+Shards merged: 12098 working servers
+Pool   : 69964 servers kept
+Date   : 2026-12-05 15:23 UTC
+Working: 12098
+Deep check: 10375 marked VIP (3/3 stable)
+Per-country cap 50: 10638 removed from working_clean.txt
+443+WS+TLS subset: 288 servers (445 removed by cap) -> working_443tls.txt
+Fastest ping: 19 ms | median: 651 ms
 
 Top countries (servers -> kept/VIP):
-  US: 6068 -> 50 kept, 50 VIP
-  NL: 964 -> 50 kept, 50 VIP
-  DE: 798 -> 50 kept, 50 VIP
-  CA: 767 -> 50 kept, 50 VIP
-  SG: 728 -> 50 kept, 50 VIP
-  FR: 590 -> 50 kept, 50 VIP
-  ??: 522 -> 50 kept, 50 VIP
-  JP: 346 -> 50 kept, 50 VIP
-  GB: 289 -> 50 kept, 50 VIP
-  RU: 243 -> 50 kept, 50 VIP
-  SE: 226 -> 50 kept, 50 VIP
-  KR: 194 -> 50 kept, 50 VIP
+  US: 5587 -> 50 kept, 50 VIP
+  NL: 937 -> 50 kept, 50 VIP
+  DE: 784 -> 50 kept, 50 VIP
+  CA: 702 -> 50 kept, 50 VIP
+  SG: 686 -> 50 kept, 50 VIP
+  FR: 516 -> 50 kept, 50 VIP
+  ??: 469 -> 50 kept, 50 VIP
+  JP: 274 -> 50 kept, 50 VIP
+  GB: 242 -> 50 kept, 50 VIP
+  SE: 239 -> 50 kept, 50 VIP
+  RU: 198 -> 50 kept, 50 VIP
+  HK: 154 -> 50 kept, 50 VIP
