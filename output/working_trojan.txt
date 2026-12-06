@@ -1,3 +1,1 @@
-trojan://auto@104.18.37.127:2096?type=ws&security=tls&fp=chrome&host=azadnet-5o5.pages.dev#🇺🇸 US Newark 189ms
-trojan://e4ef5c9e-f4b1-4cc8-9389-1ae324700b25@104.18.37.127:443?security=tls&sni=sopor-gpbs.amirkhanir20.workers.dev&type=ws&host=sopor-gpbs.amirkhanir20.workers.dev&path=%2Fstream%2FDEVCOP%2F1ae324700b25%3Fed%3D2048&fp=ios&allowInsecure=0#🇺🇸 US Newark 1183ms | 🔒
-trojan://e4ef5c9e-f4b1-4cc8-9389-1ae324700b25@104.18.37.127:443?path=%2Fstream%2FDEVCOP%2F1ae324700b25%3Fed%3D2048&security=tls&insecure=0&host=sopor-gpbs.amirkhanir20.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=sopor-gpbs.amirkhanir20.workers.dev#🇺🇸 US Newark 2669ms | %E2%98%81%EF%B8%8F%20Cloudflare%200487
+trojan://auto@104.18.37.127:2096?type=ws&security=tls&fp=chrome&host=azadnet-5o5.pages.dev#🇺🇸 US Newark 232ms
