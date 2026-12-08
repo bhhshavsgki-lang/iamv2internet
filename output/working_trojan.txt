@@ -1,2 +1,1 @@
-trojan://DEVV-ACON@104.18.37.127:443?path=%2Facon-trojan-ws&security=tls&insecure=0&host=pme.acon-script.store&type=ws&allowInsecure=0&sni=pme.acon-script.store#🇺🇸 US St Louis 530ms | %5BOpenRay%5D%20%F0%9F%8C%90XX-1829
-trojan://auto@104.18.37.127:2096?type=ws&security=tls&fp=chrome&host=azadnet-5o5.pages.dev#🇺🇸 US Newark 679ms
+trojan://DEVV-ACON@104.18.37.127:443?allowInsecure=0&sni=pme.acon-script.store&type=ws&path=/acon-trojan-ws#🇺🇸 US St Louis 1224ms | %F0%9F%87%BA%F0%9F%87%B8US_13%7C2.2MB/s
