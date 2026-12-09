@@ -1,1 +1,0 @@
-trojan://DEVV-ACON@104.18.37.127:443?allowInsecure=0&sni=pme.acon-script.store&type=ws&path=/acon-trojan-ws#🇺🇸 US St Louis 1224ms | %F0%9F%87%BA%F0%9F%87%B8US_13%7C2.2MB/s
