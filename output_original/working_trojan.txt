@@ -1,33 +1,39 @@
-trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.26.7.37:443?sni=azadnet-4tt.pages.dev&type=ws&path=%2Fazadnet-4tt.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&host=azadnet-4tt.pages.dev#🇺🇸 US Newark 255ms | 0009
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=tcp&fp=chrome#🇺🇸 US Los Angeles 761ms | 🔒
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com#🇺🇸 US Los Angeles 767ms | v2go%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%2
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp#🇺🇸 US Los Angeles 771ms | %5Bopenproxylist.com%5D%20DE%2016250401
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&type=tcp#🇺🇸 US Los Angeles 790ms | US 🇺🇸 | @Raydikalx | 3CF69F
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&headerType=none&type=tcp&sni=hk.catxstar.com#🇺🇸 US Los Angeles 793ms | %F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20269139
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&type=tcp&fp=chrome#🇺🇸 US Los Angeles 804ms | %F0%9F%87%A9%F0%9F%87%AA%20%E6%9C%BA%E5%9C%BA%E6%8
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?type=tcp&sni=free.free-host.store#🇸🇬 SG Singapore 818ms | %40happ_tmn
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#🌍 ?? 824ms | 🔥Join+Telegram:@Farah_VPN🟣
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?type=tcp#🇸🇬 SG Singapore 837ms | %5BOpenRay%5D%20%F0%9F%8C%90XX-732
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#🌍 ?? 842ms | US   TROJAN-TCP-TLS - Nearoute Limited  157.254.38
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=free.free-host.store&type=tcp&fp=chrome#🇸🇬 SG Singapore 844ms | %5BOpenRay%5D%20%F0%9F%8C%90XX-2096
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇺🇸 US Los Angeles 845ms | 🔥Join+Telegram:@Farah_VPN🟣
-trojan://BYJqNZa-zcV4DwuboogRHBc2RknDEKHV@151.115.101.137:443?sni=static.24ip.me&type=tcp#🇵🇱 PL Warsaw 859ms | %5BOpenRay%5D%20%F0%9F%87%B5%F0%9F%87%B1PL-36
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&path=/#🇺🇸 US 879ms | US 🇺🇸 | @Raydikalx | B5C643
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&path=/#🇺🇸 US Los Angeles 885ms | %F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20787832
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#🇸🇬 SG Singapore 926ms | SG 🇸🇬 | @Raydikalx | 684BF5
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🌍 ?? 940ms | 🔥Join+Telegram:@Farah_VPN🟣
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#🇺🇸 US Los Angeles 977ms | _%E7%BE%8E%E5%9B%BD%20%2835%29
-trojan://bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w@151.115.101.137:443?sni=static.24ip.me&type=tcp#🇵🇱 PL Warsaw 1004ms | %5BOpenRay%5D%20%F0%9F%87%B5%F0%9F%87%B1PL-37
-trojan://PogNeek8Yh2tkoL-SPqroS86LVUMRXj3@151.115.101.142:443?sni=static.24ip.me&type=tcp#🇵🇱 PL Warsaw 1031ms | PL
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 HK Hong Kong 1063ms | HK
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#🌍 ?? 1063ms | %F0%9F%87%BA%F0%9F%87%B8_%E7%BE%8E%E5%9B%BD%20%283
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇺🇸 US Los Angeles 1170ms | 🔥Join+Telegram:@Farah_VPN🟣
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=t21.emnode.top#🇩🇪 DE Frankfurt am Main 1408ms | 🔥Join+Telegram:@Farah_VPN🟣
-trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰 HK Hong Kong 1479ms | v2go%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20HK%20%7C%2
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?security=tls&insecure=0&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇸🇬 SG Singapore 1574ms | %F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20360785
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?sni=hk.catxstar.com&type=tcp#🇸🇬 SG Singapore 1574ms | SG
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?sni=t29.emnode.top&peer=t29.emnode.top&security=tls#🇩🇪 DE Frankfurt am Main 1590ms | SC   TROJAN-TCP-TLS - AKILE LTD  156.226.174.41
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#🌍 ?? 2048ms | %5BOpenRay%5D%20%F0%9F%8C%90XX-1423
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top&type=tcp&allowInsecure=0#🌍 ?? 2658ms | 🔒
-trojan://pe7a5mbpln1nqg6l@62.60.209.6:8443?extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&host=45.157.235.155&mode=auto&path=%2Fekenejdkdkd&pbk=uN5H77J5eEQr9q0DeQf0gPg7c8G0ocOggIRged6QQx0&security=reality&sid=ba0283fa74&sni=arvancloud.ir&spx=%2F6de4b68bbac44a3&type=xhttp&x_padding_bytes=100-1000#🇮🇷 IR Tehran 2745ms | 🔥Join+Telegram:@Farah_VPN🟣
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&type=tcp&fp=firefox&allowInsecure=0#🇩🇪 DE Frankfurt am Main 3239ms | 🔒
+trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.26.7.37:443?sni=azadnet-4tt.pages.dev&type=ws&path=%2Fazadnet-4tt.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&host=azadnet-4tt.pages.dev#🇺🇸 US Newark 213ms | 0009
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#🇩🇪 DE Frankfurt am Main 627ms | 🔥Join+Telegram:@Farah_VPN🟣
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?security=tls&sni=hk.catxstar.com&path=/#🇩🇪 DE Frankfurt am Main 660ms | 🔒
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&path=/#🇺🇸 US Los Angeles 672ms | %F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20787832
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#🇸🇬 SG Singapore 680ms | 🔥Join+Telegram:@Farah_VPN🟣
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#🇸🇬 SG Singapore 703ms | SG 🇸🇬 | @Raydikalx | 684BF5
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&headerType=none&type=tcp&sni=hk.catxstar.com#🌍 ?? 755ms | %F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20269139
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com#🌍 ?? 757ms | v2go%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%2
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#🌍 ?? 757ms | %F0%9F%87%BA%F0%9F%87%B8_%E7%BE%8E%E5%9B%BD%20%283
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&type=tcp#🇺🇸 US 763ms | US 🇺🇸 | @Raydikalx | 3CF69F
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇺🇸 US Los Angeles 764ms | %F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20254707
+trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&peer=peaceful-lamprey.otter826.click&security=tls#🇭🇰 HK Hong Kong 782ms | HK   TROJAN-TCP-TLS - G-Core Labs S.A.  185.14.47.
+trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰 HK Hong Kong 790ms | v2go%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20HK%20%7C%2
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#🌍 ?? 793ms | %F0%9F%87%BA%F0%9F%87%B8_%E7%BE%8E%E5%9B%BD%20%283
+trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 HK Hong Kong 797ms | 🔥Join+Telegram:@Farah_VPN🟣
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&type=tcp#🌍 ?? 799ms | HK
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&path=/#🇺🇸 US Los Angeles 826ms | US 🇺🇸 | @Raydikalx | B5C643
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=tcp&fp=chrome#🇺🇸 US Los Angeles 868ms | 🔒
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🇺🇸 US Los Angeles 875ms | 🔥Join+Telegram:@Farah_VPN🟣
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?allowInsecure=0&sni=hk.catxstar.com#🇺🇸 US Los Angeles 885ms | %E7%BE%8E%E5%9B%BD_1212154231+L39
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp#🇺🇸 US Los Angeles 894ms | %5Bopenproxylist.com%5D%20DE%2016250401
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇺🇸 US Los Angeles 896ms | 🔥Join+Telegram:@Farah_VPN🟣
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#🇺🇸 US Los Angeles 898ms | US   TROJAN-TCP-TLS - Nearoute Limited  157.254.38
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#🇸🇬 SG Singapore 911ms | SG   TROJAN-TCP-TLS - G-Core Labs S.A.  45.135.228
+trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#🇸🇬 SG Singapore 920ms | @V2ray_Collector
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇺🇸 US Los Angeles 938ms | 🔥Join+Telegram:@Farah_VPN🟣
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&type=tcp&fp=chrome#🇺🇸 US Los Angeles 963ms | %F0%9F%87%A9%F0%9F%87%AA%20%E6%9C%BA%E5%9C%BA%E6%8
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#🌍 ?? 986ms | _%E7%BE%8E%E5%9B%BD%20%2835%29
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#🌍 ?? 1048ms | 🔥Join+Telegram:@Farah_VPN🟣
+trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#🇭🇰 HK Hong Kong 1149ms | @ConfigV2RayNG
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?security=tls&insecure=0&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇸🇬 SG Singapore 1317ms | %F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20360785
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?sni=hk.catxstar.com&type=tcp#🇸🇬 SG Singapore 1343ms | SG
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=firefox&sni=t21.emnode.top#🇩🇪 DE Frankfurt am Main 1758ms | %5BOpenRay%5D%20%F0%9F%8C%90XX-239
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&fp=chrome&sni=t29.emnode.top#🇩🇪 DE Frankfurt am Main 1962ms
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top&type=tcp#🇩🇪 DE Frankfurt am Main 2258ms | %5BOpenRay%5D%20%F0%9F%8C%90XX-180
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&type=tcp&allowInsecure=0#🇩🇪 DE Frankfurt am Main 2593ms
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top#🇩🇪 DE Frankfurt am Main 3113ms | %5BOpenRay%5D%20%F0%9F%87%B8%F0%9F%87%A8SC-4
+trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.46.6:443?security=tls&sni=support.nathaya.web.id&type=ws&host=id2.nathaya.web.id&path=%2Ftrojan-ws#🇺🇸 US San Jose 4651ms | 🔒
+trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?security=tls&sni=support.nathaya.web.id&type=ws&host=id2.nathaya.web.id&path=%2Ftrojan-ws#🇺🇸 US San Jose 5109ms | 🔒
