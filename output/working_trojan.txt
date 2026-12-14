@@ -1,1 +1,2 @@
-trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.18.37.127:443?sni=azadnet-4tt.pages.dev&type=ws&path=%2Fazadnet-4tt.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&host=azadnet-4tt.pages.dev#🇺🇸 US Newark 987ms | 0009
+trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.18.37.127:443?sni=azadnet-4tt.pages.dev&type=ws&path=%2Fazadnet-4tt.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&host=azadnet-4tt.pages.dev#🇺🇸 US Newark 808ms | 0009
+trojan://SvCfTrojanbcdd0a945ddc@104.18.37.127:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf#🇺🇸 US Newark 949ms | %5BOpenRay%5D%20%F0%9F%8C%90XX-1608
